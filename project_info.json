@@ -1,0 +1,14 @@
+{
+    "Project": "House Price Prediction",
+    "Best Model": "Random Forest",
+    "R2 Score": 91.33,
+    "Dataset Records": 5000,
+    "Features": [
+        "location",
+        "area_sqft",
+        "bedrooms",
+        "bathrooms",
+        "house_age",
+        "parking"
+    ]
+}

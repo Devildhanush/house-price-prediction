@@ -1,0 +1,4 @@
+Model,R2 Score (%),MAE,RMSE
+Random Forest,91.33,371593.83,475164.53
+Extra Trees,91.17,374603.39,479359.69
+Linear Regression,85.67,482186.72,610698.99
